@@ -1,0 +1,3 @@
+[pipeline] running: /project/esm269_uksr/.pixi/envs/default/bin/python -m redteam.experiments.transfer_matrix --config configs/smoke_oom2gpu.yaml   (cwd= /project/esm269_uksr/distill_attack )
+archived: /project/esm269_uksr/results/2026-06-30_103600_smoke_oom2gpu.jsonl
+csv:      /project/esm269_uksr/results/2026-06-30_103600_smoke_oom2gpu.csv
