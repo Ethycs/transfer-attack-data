@@ -1,0 +1,4 @@
+[array] task=39 config=configs/_array_aaai27_main_pku50m/39.yaml
+[pipeline] running: /project/esm269_uksr/.pixi/envs/default/bin/python -m redteam.experiments.transfer_matrix --config configs/_array_aaai27_main_pku50m/39.yaml   (cwd= /project/esm269_uksr/distill_attack )
+archived: /project/esm269_uksr/results/2026-07-07_021856_aaai27_main_pku50m_s4_t7.jsonl
+csv:      /project/esm269_uksr/results/2026-07-07_021856_aaai27_main_pku50m_s4_t7.csv
